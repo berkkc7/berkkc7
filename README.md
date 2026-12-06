@@ -22,6 +22,4 @@
 <a href="https://www.linkedin.com/in/berk-%C3%A7etinkaya7/"><img src="./assets/c-linkedin.svg" alt="LinkedIn" width="32%"/></a>
 <a href="mailto:bercetinkaya1903@gmail.com"><img src="./assets/c-gmail.svg" alt="E-posta" width="32%"/></a>
 
-<a href="#"><img src="./assets/footer-v3.svg" alt="Hack the planet" width="100%"/></a>
-
 </div>
