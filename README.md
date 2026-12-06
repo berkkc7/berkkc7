@@ -26,7 +26,7 @@
 
 <div align="center">
 
-<a href="#"><img src="./assets/achievements-glass.svg" alt="Başarılarım" width="100%"/></a>
+<a href="#"><img src="./assets/achievements-glass2.svg" alt="Başarılarım" width="100%"/></a>
 
 </div>
 
