@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="28" viewBox="0 0 1000 28"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#020617"/><stop offset="1" stop-color="#08183a"/></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bae6fd" stop-opacity=".20"/><stop offset="1" stop-color="#3b82f6" stop-opacity=".05"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0f2fe" stop-opacity=".75"/><stop offset=".5" stop-color="#38bdf8" stop-opacity=".12"/><stop offset="1" stop-color="#60a5fa" stop-opacity=".45"/></linearGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="num" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0f2fe"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></linearGradient>
+<linearGradient id="tt" x1="0" x2="1"><stop offset="0" stop-color="#e0f2fe"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1d9bf0" stroke-opacity=".08"/></pattern>
+<pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".22"/></pattern>
+</defs><style>
+text{font-family:Consolas,'Courier New',monospace}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.f{animation:fl 5s ease-in-out infinite}
+@keyframes bl{50%{opacity:.15}} .bl{animation:bl 1.2s steps(1) infinite}
+@keyframes gl1{0%,88%,100%{transform:translate(0,0)}90%{transform:translate(-6px,1px)}92%{transform:translate(5px,-2px)}94%{transform:translate(-3px,0)}96%{transform:translate(0,0)}}
+@keyframes gl2{0%,88%,100%{transform:translate(0,0)}90%{transform:translate(6px,-1px)}92%{transform:translate(-5px,2px)}94%{transform:translate(3px,0)}96%{transform:translate(0,0)}}
+.g1{animation:gl1 4s linear infinite} .g2{animation:gl2 4s linear infinite}
+@keyframes sc{from{transform:translateY(-60px)}to{transform:translateY(400px)}} .sc{animation:sc 5s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-60}} .dash{animation:dash 2s linear infinite}
+.t{fill:#fff;font-size:15px;font-weight:700}
+.s{fill:#9ccdf5;font-size:13px}
+.n{fill:url(#num);font-size:46px;font-weight:800}
+.l{fill:#7dd3fc;font-size:11px;font-weight:700;letter-spacing:2px}
+.tag{fill:#38bdf8;fill-opacity:.55;font-size:11px}
+</style><line x1="0" y1="14" x2="1000" y2="14" stroke="url(#fade)" stroke-width="1.5"/>
+<polygon points="500,6 508,14 500,22 492,14" fill="#38bdf8" filter="url(#glow)"/>
+<circle r="3" cy="14" fill="#e0f2fe" filter="url(#glow)"><animate attributeName="cx" values="0;1000" dur="4s" repeatCount="indefinite"/></circle>
+<text x="40" y="18" class="tag">01001000 01000001 01000011 01001011</text><text x="960" y="18" text-anchor="end" class="tag">01010100 01001000 01000101</text></svg>
